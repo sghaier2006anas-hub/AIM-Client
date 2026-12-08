@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "aim",
+  "version": "1.0.0",
+  "name": "AIM Client",
+  "description": "AIM client",
+  "authors": ["AIM"],
+  "environment": "client",
+  "entrypoints": { "client": ["aim.AimClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
